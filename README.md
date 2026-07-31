@@ -41,4 +41,3 @@ A transparent reconstruction of solved practice problems from freeCodeCamp-style
 
 - The files were recreated with current timestamps and honest commit history.
 - The repository is organized by language under `solutions/javascript/` and `solutions/python/`.
-- `generate_repo.py` can be rerun safely to rebuild the tree.
